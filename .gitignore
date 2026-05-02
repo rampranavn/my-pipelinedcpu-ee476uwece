@@ -1,0 +1,16 @@
+# Quartus generated folders
+lab3_finalvar/db/
+lab3_finalvar/incremental_db/
+lab3_finalvar/output_files/
+lab3_finalvar/simulation/
+lab3_finalvar/work/
+
+# ModelSim / simulation outputs
+*.wlf
+wlft*
+transcript
+
+# Backup/generated files
+*.bak
+*.rpt
+*.flock
